@@ -67,4 +67,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "swarm_sdk", "= 2.1.3"
+gem "swarm_sdk", "2.6.1"
